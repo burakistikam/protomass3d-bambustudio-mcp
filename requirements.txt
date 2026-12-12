@@ -1,0 +1,3 @@
+mcp==1.30.0
+pywin32==312
+bambu-studio-mcp @ https://github.com/BananaRama123/bambu-studio-mcp/archive/511b103b755006b6135b01a26d665fffccd4a342.zip
